@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-color: #ffffff;
+    --text-color: #000000;
+    --card-bg: #ffffff;
+    --card-border: #e2e8f0;
+    --accent-color: #4f46e5;
+  }
+
+  body.dark-mode {
+    --bg-color: #0f172a;
+    --text-color: #ffffff;
+    --card-bg: #1e293b;
+    --card-border: #334155;
+    --accent-color: #6366f1;
+  }
+
+  body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.3s ease, color 0.3s ease;
+    margin: 0;
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  }
+
+  /* Ensure all elements inherit colors correctly */
+  * {
+    border-color: var(--card-border);
+  }
+}
+
+/* Custom utility classes for the theme */
+.theme-bg { background-color: var(--bg-color); }
+.theme-text { color: var(--text-color); }
+.theme-card { 
+  background-color: var(--card-bg); 
+  border: 1px solid var(--card-border);
+}
+.theme-border { border-color: var(--card-border); }

@@ -1,0 +1,5 @@
+{
+  "name": "Smart Text Analyzer",
+  "description": "A modern, client-side text analysis tool featuring sentiment analysis, keyword extraction, and summarization without external APIs.",
+  "requestFramePermissions": []
+}
